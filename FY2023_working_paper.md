@@ -8,18 +8,18 @@
 
 ## 1. Profit & Loss (excluding remaining Iran dev costs)
 
-### Income (assessable): $74,515
+### Income (assessable): $72,115
 
 | Item | AUD |
 |---|---:|
-| Gross income | 76,855 |
+| Gross income | 74,455 |
 | Less customer refunds (MAGIQSoft Refund INV0450) | (2,340) |
-| **Net assessable income** | **74,515** |
+| **Net assessable income** | **72,115** |
 
 Income breakdown by source:
 | Item | AUD |
 |---|---:|
-| Invoice-referenced payments | 23,500 |
+| Invoice-referenced payments | 19,180 |
 | Referred customer (Hayati/Ehsan) | 16,990 |
 | Website/software work | 7,605 |
 | PME | 5,000 |
@@ -31,7 +31,7 @@ Income breakdown by source:
 | Hosting service | 1,700 |
 | MPX KAASI Integration | 1,500 |
 | Host fee | 1,200 |
-| Hosam Al Zamily integration | 1,100 |
+| Hosam Al Zamily integration | 2,020 |
 | BestGroup | 1,000 |
 | BoQ payment | 700 |
 | Ismail Iskandari | 610 |
@@ -63,9 +63,9 @@ No customer-channel remittance to Narmafzar this year (consistent with FY2022 on
 
 | | AUD |
 |---|---:|
-| Net assessable income | 74,515 |
+| Net assessable income | 72,115 |
 | Less: Australian deductions | (22,261) |
-| **Subtotal before remaining Iran dev costs** | **52,254** |
+| **Subtotal before remaining Iran dev costs** | **49,854** |
 | Less: Iran dev costs (Iran personal account — TBC) | TBC |
 | **Final taxable income** | **TBC** |
 
@@ -120,14 +120,14 @@ Major personal items:
 
 | | FY2017 | FY2018 | FY2019 | FY2020 | FY2021 | FY2022 | FY2023 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Net assessable income | 45,330 | 43,178 | 60,610 | 47,793 | 62,401 | 66,335 | **74,515** |
+| Net assessable income | 45,330 | 43,178 | 60,610 | 47,793 | 62,401 | 66,335 | **72,115** |
 | AU deductions | 6,856 | 8,259 | 12,414 | 14,734 | 18,642 | 13,080 | **22,261** |
-| Subtotal pre-Iran | 38,474 | 34,918 | 48,196 | 33,059 | 43,759 | 53,255 | 52,254 |
+| Subtotal pre-Iran | 38,474 | 34,918 | 48,196 | 33,059 | 43,759 | 53,255 | 49,854 |
 | Drawings | 45,634 | 47,100 | 59,044 | 39,115 | 49,189 | 55,086 | **59,871** |
 | Director loans IN | 7,650 | 14,704 | 7,240 | 8,250 | 4,707 | 1,600 | 9,334 |
 
 Observations:
-- **Highest income year of the 7** ($74,515)
+- **Highest income year of the 7** ($72,115)
 - **AU deductions hit a record** $22,261 (driven by AWS scaling + huge PayPal volume + Apple hardware)
 - **Drawings now highest ever** at ~$60k — Division 7A planning critical
 - The business is clearly mature and profitable
