@@ -1,0 +1,319 @@
+Date,Description,Debit,Credit,Balance,Category
+01/07/2024,OSKODEPOSIT 01JUL21:57 | ArastouThirdpaymentARASTOUMIRSHAHIT,,500.00,493.91,Income (payment ref)
+01/07/2024,OSKOWITHDRAWAL 01JUL21:58 | HosseinHayati,400.00,,93.91,Drawings - Personal (transfer to self)
+01/07/2024,PAYPALAUSTRALIA | 1035359306651,80.00,,13.91,Deductible - PayPal services
+02/07/2024,PAYPALAUSTRALIA | 1035377674325,11.09,,2.82,Deductible - PayPal services
+03/07/2024,SCTDEPOSIT 02JUL23:54 | Inv0552Inv0552ArianaExchangePtyLt,,900.00,902.82,Income (invoice/ref)
+03/07/2024,OSKOWITHDRAWAL 03JUL00:40 | HosseinHayati,900.00,,2.82,Drawings - Personal (transfer to self)
+04/07/2024,OSKODEPOSIT 04JUL15:19 | FOXRITALATIF,,600.00,602.82,Income (Rita Latif/Fox Travel)
+04/07/2024,OSKOWITHDRAWAL 04JUL15:35 | HosseinHayati,600.00,,2.82,Drawings - Personal (transfer to self)
+06/07/2024,SCTDEPOSIT 06JUL16:20 | PmePty.Ltd.,,600.00,602.82,Income (PME)
+09/07/2024,OSKODEPOSIT 09JUL10:27 | HostingServicesMNGPGHASEMPOURMANAF,,600.00,1202.82,Income (hosting service)
+09/07/2024,EFTPOSDEBIT 09JUL10:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,1187.83,Deductible - Hardware/SW
+09/07/2024,OSKOWITHDRAWAL 09JUL10:29 | HosseinHayati,1100.00,,87.83,Drawings - Personal (transfer to self)
+11/07/2024,PAYPALAUSTRALIA | 1035569705912,64.00,,23.83,Deductible - PayPal services
+12/07/2024,PAYPALAUSTRALIA | 1035589741826,13.99,,9.84,Deductible - PayPal services
+16/07/2024,OSKODEPOSIT 16JUL11:57 | INV0555MPMPCapitalPtyLtd,,1320.00,1329.84,Income (invoice/ref)
+16/07/2024,OSKOWITHDRAWAL 16JUL11:58 | HosseinHayati,1300.00,,29.84,Drawings - Personal (transfer to self)
+22/07/2024,STSolarVic | SolVicINS00180007,38.54,,-8.70,Drawings - Home solar finance
+23/07/2024,OVERDRAWNFEE,15.00,,-23.70,Deductible - Bank fees
+25/07/2024,SCTDEPOSIT 25JUL18:02 | radioneshathayatiMASOUDZOOHORI,,1000.00,976.30,Income (referred customer)
+30/07/2024,OSKOWITHDRAWAL 30JUL09:15 | HosseinHayati,950.00,,26.30,Drawings - Personal (transfer to self)
+31/07/2024,DEBITINTEREST,0.01,,26.29,Deductible - Bank fees
+31/07/2024,ACCOUNT-KEEPINGFEE,10.00,,16.29,Deductible - Bank fees
+01/08/2024,CASHDEPOSIT,,960.00,976.29,Director Loan (cash no ref)
+01/08/2024,PAYPALAUSTRALIA | 1035991812738,80.00,,896.29,Deductible - PayPal services
+02/08/2024,PAYPALAUSTRALIA | 1036012742764,11.09,,885.20,Deductible - PayPal services
+06/08/2024,PAYPALAUSTRALIA | 1036113940333,23.99,,49.50,Deductible - PayPal services
+06/08/2024,OSKOWITHDRAWAL 06AUG14:05 | HosseinHayati,800.00,,85.20,Drawings - Personal (transfer to self)
+06/08/2024,PAYPALAUSTRALIA | 1036112215808,11.71,,73.49,Deductible - PayPal services
+08/08/2024,PAYPALAUSTRALIA | 1036151955532,78.88,,-29.38,Deductible - PayPal services
+09/08/2024,OVERDRAWNFEE,15.00,,-44.38,Deductible - Bank fees
+09/08/2024,PAYPALAUSTRALIA | 1036173284012,14.99,,-59.37,Deductible - PayPal services
+12/08/2024,OVERDRAWNFEE,15.00,,1025.63,Deductible - Bank fees
+12/08/2024,PAYPALAUSTRALIA | 1036234889372,200.00,,825.63,Deductible - PayPal services
+12/08/2024,OSKOWITHDRAWAL 12AUG14:27 | HosseinHayati,1500.00,,1040.63,Drawings - Personal (transfer to self)
+12/08/2024,PAYPALAUSTRALIA | 1036234909845,200.00,,625.63,Deductible - PayPal services
+12/08/2024,CASHDEPOSIT 558 | INV0558,,300.00,2740.63,Income (invoice/ref)
+12/08/2024,OSKODEPOSIT 12AUG14:26 | INV0548INV0548MPCapitalPtyLtd,,1500.00,1440.63,Income (invoice/ref)
+12/08/2024,OSKOWITHDRAWAL 12AUG12:06 | HosseinHayati,200.00,,2540.63,Drawings - Personal (transfer to self)
+12/08/2024,SCTDEPOSIT 12AUG16:33 | hayatiMASOUDZOOHORI,,1000.00,2440.63,Income (referred customer)
+20/08/2024,SCTDEPOSIT 20AUG18:15 | radioneshathayatiMASOUDZOOHORI,,1000.00,1625.63,Income (referred customer)
+22/08/2024,STSolarVic | SolVicINS00180007,38.54,,1587.09,Drawings - Home solar finance
+29/08/2024,OSKOWITHDRAWAL 29AUG10:30 | HosseinHayati,1580.00,,7.09,Drawings - Personal (transfer to self)
+31/08/2024,DEBITINTEREST,0.06,,7.03,Deductible - Bank fees
+31/08/2024,ACCOUNT-KEEPINGFEE,10.00,,-2.97,Deductible - Bank fees
+02/09/2024,PAYPALAUSTRALIA | 1036648835448,11.09,,-14.06,Deductible - PayPal services
+03/09/2024,OVERDRAWNFEE,15.00,,-29.06,Deductible - Bank fees
+04/09/2024,PAYPALAUSTRALIA | 1036707342562,200.00,,-429.06,Deductible - PayPal services
+04/09/2024,PAYPALAUSTRALIA | 1036707315748,200.00,,-229.06,Deductible - PayPal services
+05/09/2024,DIRECTDEBIT DISHONOUR,,200.00,-229.06,Bank reversal
+05/09/2024,DIRECTDEBIT DISHONOUR,,200.00,-29.06,Bank reversal
+05/09/2024,CASHDEPOSIT 559,,800.00,770.94,Director Loan (cash no ref)
+05/09/2024,OSKOWITHDRAWAL 05SEP15:25 | HosseinHayati,770.00,,0.94,Drawings - Personal (transfer to self)
+05/09/2024,PAYPALAUSTRALIA | 1036730075241,161.77,,-160.83,Deductible - PayPal services
+06/09/2024,OVERDRAWNFEE,15.00,,-175.83,Deductible - Bank fees
+06/09/2024,PAYPALAUSTRALIA | 1036753694965,13.99,,-189.82,Deductible - PayPal services
+09/09/2024,PAYPALAUSTRALIA | 1036814115961,14.99,,780.19,Deductible - PayPal services
+09/09/2024,SCTDEPOSIT 09SEP10:40 | radioneshathayatiMASOUDZOOHORI,,1000.00,810.18,Income (referred customer)
+09/09/2024,OVERDRAWNFEE,15.00,,795.18,Deductible - Bank fees
+10/09/2024,IMB | Invo562parsan,,600.00,1380.19,Income (IMB Parsan)
+11/09/2024,OSKODEPOSIT 11SEP19:17 | Inv0563Invoice0563KHAWARHOMEWAREWHO,,600.00,1980.19,Income (invoice/ref)
+11/09/2024,DehghanCargoMa | dehghan,,600.00,2580.19,Income (Dehghan Cargo)
+11/09/2024,OSKOWITHDRAWAL 11SEP08:29 | HosseinHayati,1300.00,,1280.19,Drawings - Personal (transfer to self)
+12/09/2024,OSKOWITHDRAWAL 12SEP10:05 | HosseinHayati,1200.00,,80.19,Drawings - Personal (transfer to self)
+13/09/2024,PAYPALAUSTRALIA | 1036894536583,24.76,,55.43,Deductible - PayPal services
+18/09/2024,OSKODEPOSIT 18SEP21:04 | 242622137298AFSHARRREVOLUTPAYMENTSAU,,500.00,1155.43,Income (exchange-routed)
+18/09/2024,SCTDEPOSIT 18SEP16:01 | HostingServices HIPERSTARPTYLTDACN,,600.00,655.43,Income (hosting service)
+19/09/2024,OSKOWITHDRAWAL 19SEP16:26 | HosseinHayati,1150.00,,5.43,Drawings - Personal (transfer to self)
+21/09/2024,OSKODEPOSIT 21SEP16:34 | Inv0561ALADDITRAVEKNP,,600.00,605.43,Income (invoice/ref)
+23/09/2024,STSolarVic | SolVicINS00180007,38.54,,566.89,Drawings - Home solar finance
+24/09/2024,OSKODEPOSIT 24SEP10:48 | GULZAREPTYLTDINV0566GULZARPTY,,600.00,1166.89,Income (Gulzare/Kazimi)
+24/09/2024,CASHDEPOSIT 565,,400.00,1566.89,Director Loan (cash no ref)
+24/09/2024,OSKOWITHDRAWAL 24SEP09:53 | HosseinHayati,500.00,,1066.89,Drawings - Personal (transfer to self)
+24/09/2024,OSKOWITHDRAWAL 24SEP10:49 | HosseinHayati,650.00,,416.89,Drawings - Personal (transfer to self)
+24/09/2024,OSKOWITHDRAWAL 24SEP11:05 | HosseinHayati,400.00,,16.89,Drawings - Personal (transfer to self)
+30/09/2024,ACCOUNT-KEEPINGFEE,10.00,,6.63,Deductible - Bank fees
+30/09/2024,DEBITINTEREST,0.26,,16.63,Deductible - Bank fees
+01/10/2024,PAYPALAUSTRALIA | 1037275291334,80.00,,-73.37,Deductible - PayPal services
+02/10/2024,PAYPALAUSTRALIA | 1037284129265,11.09,,-99.46,Deductible - PayPal services
+02/10/2024,OVERDRAWNFEE,15.00,,-88.37,Deductible - Bank fees
+03/10/2024,OVERDRAWNFEE,15.00,,-114.46,Deductible - Bank fees
+07/10/2024,PAYPALAUSTRALIA | 1037392280796,13.99,,-128.45,Deductible - PayPal services
+07/10/2024,PAYPALAUSTRALIA | 1037413264018,200.00,,-328.45,Deductible - PayPal services
+07/10/2024,PAYPALAUSTRALIA | 1037413274203,200.00,,-528.45,Deductible - PayPal services
+08/10/2024,DIRECTDEBIT DISHONOUR,,200.00,-328.45,Bank reversal
+08/10/2024,DIRECTDEBIT DISHONOUR,,200.00,-128.45,Bank reversal
+08/10/2024,DIRECTDEBIT DISHONOUR,,13.99,-114.46,Bank reversal
+08/10/2024,OSKODEPOSIT 08OCT11:34 | INV0567SarafiSetareaMRALIMADADHAID,,1200.00,1085.54,Income (exchange-routed)
+09/10/2024,OSKOWITHDRAWAL 09OCT19:52 | HosseinHayati,1000.00,,70.55,Drawings - Personal (transfer to self)
+09/10/2024,EFTPOSDEBIT 09OCT11:23 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,1070.55,Deductible - Hardware/SW
+09/10/2024,SCTDEPOSIT 09OCT17:49 | radioneshathayatiMASOUDZOOHORI,,1000.00,2085.54,Income (referred customer)
+09/10/2024,OSKOWITHDRAWAL 09OCT08:12 | HosseinHayati,1000.00,,1085.54,Drawings - Personal (transfer to self)
+21/10/2024,OSKOWITHDRAWAL 20OCT11:27 | HosseinHayati,50.00,,20.55,Drawings - Personal (transfer to self)
+22/10/2024,OSKOWITHDRAWAL 22OCT11:09 | HosseinHayati,20.00,,0.55,Drawings - Personal (transfer to self)
+22/10/2024,STSolarVic | SolVicINS00180007,38.54,,-37.99,Drawings - Home solar finance
+23/10/2024,OVERDRAWNFEE,15.00,,-52.99,Deductible - Bank fees
+31/10/2024,DEBITINTEREST,0.41,,-53.40,Deductible - Bank fees
+31/10/2024,ACCOUNT-KEEPINGFEE,10.00,,-63.40,Deductible - Bank fees
+04/11/2024,PAYPALAUSTRALIA | 1037994004509,52.39,,-126.88,Deductible - PayPal services
+04/11/2024,PAYPALAUSTRALIA | 1037946007252,11.09,,-74.49,Deductible - PayPal services
+05/11/2024,DIRECTDEBIT DISHONOUR,,52.39,-74.49,Bank reversal
+05/11/2024,DIRECTDEBIT DISHONOUR,,11.09,-63.40,Bank reversal
+06/11/2024,PAYPALAUSTRALIA | 1038053584899,13.99,,-77.39,Deductible - PayPal services
+07/11/2024,OVERDRAWNFEE,15.00,,-92.39,Deductible - Bank fees
+08/11/2024,CASHDEPOSIT | BARTARPTYLTD,,3600.00,3507.61,Director Loan (cash no ref)
+08/11/2024,SCTDEPOSIT 08NOV22:00 | DODMANExchangeLicensefeeSHAHRAMHOBD,,3600.00,7107.61,Income (Dodman Exchange)
+08/11/2024,OSKOWITHDRAWAL 08NOV10:53 | HosseinHayati,3000.00,,4107.61,Drawings - Personal (transfer to self)
+09/11/2024,EFTPOSDEBIT 09NOV12:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,4092.62,Deductible - Hardware/SW
+11/11/2024,OSKODEPOSIT 10NOV14:24 | NikeaNIKEAPTY,,3000.00,7092.62,Income (Nikea Pty)
+11/11/2024,PAYPALAUSTRALIA | 1038161327455,200.00,,6892.62,Deductible - PayPal services
+14/11/2024,TFRWDLBPAYINTERNET14NOV18:30 | TOASIC 2291658765774,321.00,,6571.62,Deductible - ASIC
+18/11/2024,CBA | radioneshat,,1000.00,7571.62,Income (Radio Neshat)
+18/11/2024,PAYPALAUSTRALIA | 1038317632898,5.11,,7566.51,Deductible - PayPal services
+22/11/2024,OSKOWITHDRAWAL 22NOV20:01 | HosseinHayati,100.00,,7466.51,Drawings - Personal (transfer to self)
+22/11/2024,STSolarVic | SolVicINS00180007,38.54,,7427.97,Drawings - Home solar finance
+23/11/2024,OSKOWITHDRAWAL 23NOV17:19 | HosseinHayati,600.00,,6827.97,Drawings - Personal (transfer to self)
+27/11/2024,OSKOWITHDRAWAL 27NOV10:05 | HosseinHayati,6800.00,,27.97,Drawings - Personal (transfer to self)
+28/11/2024,AquireFX | ALIEXPRESS,,7100.00,7127.97,Income (Express)
+29/11/2024,OSKOWITHDRAWAL 29NOV19:13 | HosseinHayati,300.00,,6827.97,Drawings - Personal (transfer to self)
+30/11/2024,DEBITINTEREST,0.16,,6827.81,Deductible - Bank fees
+30/11/2024,ACCOUNT-KEEPINGFEE,10.00,,6817.81,Deductible - Bank fees
+02/12/2024,PAYPALAUSTRALIA | 1038627276212,11.09,,6806.72,Deductible - PayPal services
+02/12/2024,PAYPALAUSTRALIA | 1038608810237,85.00,,6721.72,Deductible - PayPal services
+04/12/2024,SCTDEPOSIT 04DEC11:34 | radioneshathayatiMASOUDZOOHORI,,1000.00,7721.72,Income (referred customer)
+04/12/2024,OSKOWITHDRAWAL 04DEC12:22 | HosseinHayati,500.00,,7221.72,Drawings - Personal (transfer to self)
+05/12/2024,OSKOWITHDRAWAL 05DEC15:49 | HosseinHayati,200.00,,7021.72,Drawings - Personal (transfer to self)
+06/12/2024,PAYPALAUSTRALIA | 1038747334448,68.88,,6438.85,Deductible - PayPal services
+06/12/2024,PAYPALAUSTRALIA | 1038751142631,13.99,,6507.73,Deductible - PayPal services
+06/12/2024,OSKOWITHDRAWAL 06DEC13:25 | HosseinHayati,500.00,,6521.72,Drawings - Personal (transfer to self)
+07/12/2024,OSKOWITHDRAWAL 07DEC12:45 | HosseinHayati,400.00,,6038.85,Drawings - Personal (transfer to self)
+07/12/2024,OSKOWITHDRAWAL 07DEC13:17 | HosseinHayati,200.00,,5838.85,Drawings - Personal (transfer to self)
+09/12/2024,OSKOWITHDRAWAL 09DEC08:46 | HosseinHayati,200.00,,5638.85,Drawings - Personal (transfer to self)
+09/12/2024,EFTPOSDEBIT 09DEC12:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,5623.86,Deductible - Hardware/SW
+09/12/2024,PAYPALAUSTRALIA | 1038770285853,29.59,,5594.27,Deductible - PayPal services
+11/12/2024,OSKOWITHDRAWAL 11DEC18:58 | HosseinHayati,300.00,,5294.27,Drawings - Personal (transfer to self)
+12/12/2024,PAYPALAUSTRALIA | 1038894927139,19.00,,5275.27,Deductible - PayPal services
+13/12/2024,OSKOWITHDRAWAL 13DEC09:21 | HosseinHayati,1000.00,,4275.27,Drawings - Personal (transfer to self)
+17/12/2024,OSKOWITHDRAWAL 17DEC17:10 | HosseinHayati,200.00,,4075.27,Drawings - Personal (transfer to self)
+18/12/2024,PAYPALAUSTRALIA | 1039018344117,55.00,,4020.27,Deductible - PayPal services
+18/12/2024,PAYPALAUSTRALIA | 1039018656246,55.00,,3965.27,Deductible - PayPal services
+19/12/2024,SCTDEPOSIT 19DEC18:34 | radioneshathayatiMASOUDZOOHORI,,100.00,4065.27,Income (referred customer)
+20/12/2024,SCTDEPOSIT 19DEC22:30 | radioneshathayatiMASOUDZOOHORI,,900.00,4965.27,Income (referred customer)
+20/12/2024,OSKOWITHDRAWAL 20DEC19:52 | HosseinHayati,900.00,,4065.27,Drawings - Personal (transfer to self)
+21/12/2024,OSKODEPOSIT 21DEC12:07 | MirzaiFARHADMIRZAI,,3000.00,7065.27,Income (Mirzai)
+23/12/2024,STSolarVic | SolVicINS00180007,38.54,,6281.73,Drawings - Home solar finance
+23/12/2024,OSKOWITHDRAWAL 23DEC08:42 | HosseinHayati,1000.00,,6320.27,Drawings - Personal (transfer to self)
+23/12/2024,PAYPALAUSTRALIA | 1039103294425,,55.00,8320.27,PayPal refund (excluded)
+23/12/2024,CASHDEPOSIT | INV0572,,1200.00,8265.27,Income (invoice/ref)
+23/12/2024,OSKOWITHDRAWAL 22DEC09:36 | HosseinHayati,1000.00,,7320.27,Drawings - Personal (transfer to self)
+24/12/2024,OSKOWITHDRAWAL 24DEC10:00 | HosseinHayati,1000.00,,5281.73,Drawings - Personal (transfer to self)
+24/12/2024,OSKOWITHDRAWAL 24DEC15:23 | HosseinHayati,500.00,,4781.73,Drawings - Personal (transfer to self)
+27/12/2024,SCTDEPOSIT 27DEC21:16 | radioneshathayatiMASOUDZOOHORI,,1000.00,5781.73,Income (referred customer)
+27/12/2024,OSKOWITHDRAWAL 26DEC15:20 | HosseinHayati,500.00,,5281.73,Drawings - Personal (transfer to self)
+28/12/2024,OSKOWITHDRAWAL 28DEC08:44 | HosseinHayati,2000.00,,3281.73,Drawings - Personal (transfer to self)
+30/12/2024,OSKOWITHDRAWAL 30DEC11:01 | HosseinHayati,1000.00,,2081.73,Drawings - Personal (transfer to self)
+30/12/2024,OSKOWITHDRAWAL 30DEC16:39 | HosseinHayati,500.00,,1581.73,Drawings - Personal (transfer to self)
+30/12/2024,OSKOWITHDRAWAL 28DEC22:28 | HosseinHayati,200.00,,3081.73,Drawings - Personal (transfer to self)
+31/12/2024,ACCOUNT-KEEPINGFEE,10.00,,2071.73,Deductible - Bank fees
+31/12/2024,OSKOWITHDRAWAL 31DEC16:39 | HosseinHayati,700.00,,2081.73,Drawings - Personal (transfer to self)
+31/12/2024,OSKODEPOSIT 31DEC11:23 | Invoice0579ARIFSUPERMARKET&HOMEWA,,600.00,2781.73,Income (invoice/ref)
+31/12/2024,OSKODEPOSIT 31DEC09:37 | WebHostingTAHERNIABEHNAM,,600.00,2181.73,Income (hosting service)
+02/01/2025,PAYPALAUSTRALIA | 1039336868292,11.09,,2060.64,Deductible - PayPal services
+02/01/2025,PAYPALAUSTRALIA | 1039323650627,85.00,,1975.64,Deductible - PayPal services
+03/01/2025,HIPERSTARPTYLT | INV0574,,600.00,2575.64,Income (invoice/ref)
+03/01/2025,OSKOWITHDRAWAL 03JAN09:50 | HosseinHayati,500.00,,2075.64,Drawings - Personal (transfer to self)
+06/01/2025,VISACREDIT 02/01/25 | YOUI-PREMIUM SIPPYDOW,,59.67,2135.31,Refund
+06/01/2025,OSKOWITHDRAWAL 05JAN13:03 | HosseinHayati,500.00,,1635.31,Drawings - Personal (transfer to self)
+06/01/2025,PAYPALAUSTRALIA | 1039443455123,13.99,,1621.32,Deductible - PayPal services
+07/01/2025,OSKOWITHDRAWAL 07JAN07:33 | HosseinHayati,500.00,,1121.32,Drawings - Personal (transfer to self)
+09/01/2025,EFTPOSDEBIT 09JAN12:23 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,1106.33,Deductible - Hardware/SW
+09/01/2025,OSKOWITHDRAWAL 09JAN15:04 | HosseinHayati,500.00,,606.33,Drawings - Personal (transfer to self)
+10/01/2025,SCTDEPOSIT 10JAN13:39 | masoudzoohorihayatiMASOUDZOOHORI,,1000.00,1606.33,Income (referred customer)
+13/01/2025,OSKOWITHDRAWAL 13JAN11:01 | HosseinHayati,500.00,,1106.33,Drawings - Personal (transfer to self)
+14/01/2025,OSKOWITHDRAWAL 14JAN14:33 | HosseinHayati,500.00,,606.33,Drawings - Personal (transfer to self)
+17/01/2025,PAYPALAUSTRALIA | 1039666160967,55.00,,551.33,Deductible - PayPal services
+18/01/2025,OSKOWITHDRAWAL 18JAN11:51 | HosseinHayati,500.00,,51.33,Drawings - Personal (transfer to self)
+20/01/2025,OSKODEPOSIT 20JAN11:28 | NoorbanexchangeMOHAMMADHUSSAINMARIF,,600.00,651.33,Income (Noorban Exchange)
+20/01/2025,OSKOWITHDRAWAL 20JAN11:29 | HosseinHayati,600.00,,51.33,Drawings - Personal (transfer to self)
+21/01/2025,OSKODEPOSIT 21JAN12:08 | RimsSoftHostingINV0580FASTEnterprise,,600.00,651.33,Income (invoice/ref)
+22/01/2025,CASHDEPOSIT | REF-INV0515--REFK871,,1200.00,1851.33,Income (invoice/ref)
+22/01/2025,OSKOWITHDRAWAL 22JAN21:05 | HosseinHayati,500.00,,1351.33,Drawings - Personal (transfer to self)
+22/01/2025,STSolarVic | SolVicINS00180007,38.54,,1312.79,Drawings - Home solar finance
+24/01/2025,OSKOWITHDRAWAL 24JAN10:11 | HosseinHayati,500.00,,812.79,Drawings - Personal (transfer to self)
+25/01/2025,OSKODEPOSIT 25JAN11:02 | RimaSHMUSAWI,,600.00,1412.79,Income (Rima)
+25/01/2025,OSKOWITHDRAWAL 25JAN10:09 | HosseinHayati,800.00,,612.79,Drawings - Personal (transfer to self)
+28/01/2025,OSKOWITHDRAWAL 28JAN10:48 | HosseinHayati,500.00,,112.79,Drawings - Personal (transfer to self)
+31/01/2025,OSKOWITHDRAWAL 31JAN19:22 | HosseinHayati,110.00,,2.79,Drawings - Personal (transfer to self)
+31/01/2025,ACCOUNT-KEEPINGFEE,10.00,,-7.21,Deductible - Bank fees
+03/02/2025,PAYPALAUSTRALIA | 1039981062511,85.00,,396.70,Deductible - PayPal services
+03/02/2025,OSKODEPOSIT 03FEB17:29 | HustingservicesKANGAROOZPTYLTD,,500.00,492.79,Income (Kangarooz Pty)
+03/02/2025,PAYPALAUSTRALIA | 1039999139360,11.09,,481.70,Deductible - PayPal services
+04/02/2025,SCTDEPOSIT 04FEB13:27 | radioneshathayatiMASOUDZOOHORI,,1000.00,1396.70,Income (referred customer)
+05/02/2025,EFTPOSDEBIT 05FEB00:36 | PAYPAL*APPLE.COM/BILL Sydney AU,12.99,,1383.71,Deductible - Hardware/SW
+06/02/2025,OSKOWITHDRAWAL 06FEB10:21 | HosseinHayati,300.00,,1083.71,Drawings - Personal (transfer to self)
+06/02/2025,PAYPALAUSTRALIA | 1040102610482,13.99,,1069.72,Deductible - PayPal services
+07/02/2025,OSKOWITHDRAWAL 07FEB16:28 | HosseinHayati,500.00,,569.72,Drawings - Personal (transfer to self)
+10/02/2025,OSKOWITHDRAWAL 09FEB09:23 | HosseinHayati,500.00,,69.72,Drawings - Personal (transfer to self)
+10/02/2025,EFTPOSDEBIT 09FEB12:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,54.73,Deductible - Hardware/SW
+11/02/2025,CASHDEPOSIT | INV0582,,800.00,854.73,Income (invoice/ref)
+12/02/2025,OSKOWITHDRAWAL 12FEB10:09 | HosseinHayati,400.00,,454.73,Drawings - Personal (transfer to self)
+12/02/2025,PAYPALAUSTRALIA | 1040214488262,200.00,,254.73,Deductible - PayPal services
+12/02/2025,PAYPALAUSTRALIA | 1040214502117,200.00,,54.73,Deductible - PayPal services
+13/02/2025,CASHDEPOSIT,,600.00,654.73,Director Loan (cash no ref)
+13/02/2025,OSKOWITHDRAWAL 13FEB17:41 | HosseinHayati,600.00,,54.73,Drawings - Personal (transfer to self)
+17/02/2025,PAYPALAUSTRALIA | 1040324317011,55.00,,-0.27,Deductible - PayPal services
+18/02/2025,OSKODEPOSIT 18FEB14:51 | Nawrozi MISSSHUKRIANAWROZI,,600.00,599.73,Income (Nawrozi)
+18/02/2025,OSKODEPOSIT 18FEB16:09 | SaamiMirshahiSAAMIMIRSHAHI,,600.00,1199.73,Income (Saami Mirshahi)
+18/02/2025,OSKOWITHDRAWAL 18FEB14:52 | HosseinHayati,500.00,,699.73,Drawings - Personal (transfer to self)
+20/02/2025,OSKOWITHDRAWAL 20FEB08:06 | HosseinHayati,600.00,,99.73,Drawings - Personal (transfer to self)
+21/02/2025,OSKODEPOSIT 21FEB14:51 | ExpressExpressALISHARIATI,,500.00,599.73,Income (Express)
+24/02/2025,OSKOWITHDRAWAL 23FEB11:39 | HosseinHayati,550.00,,49.73,Drawings - Personal (transfer to self)
+24/02/2025,STSolarVic | SolVicINS00180007,38.54,,11.19,Drawings - Home solar finance
+25/02/2025,CASHDEPOSIT | AFSHAR,,400.00,411.19,Income (exchange-routed)
+26/02/2025,OSKODEPOSIT 26FEB11:35 | marzbanMarzban MarjanMarzban,,300.00,711.19,Income (Marzban)
+26/02/2025,BANKOFQLD | INV0589,,600.00,1311.19,Income (invoice/ref)
+26/02/2025,OSKOWITHDRAWAL 26FEB09:17 | HosseinHayati,400.00,,911.19,Drawings - Personal (transfer to self)
+27/02/2025,OSKOWITHDRAWAL 27FEB14:06 | HosseinHayati,900.00,,11.19,Drawings - Personal (transfer to self)
+28/02/2025,ACCOUNT-KEEPINGFEE,10.00,,1.19,Deductible - Bank fees
+03/03/2025,PAYPALAUSTRALIA | 1040582272553,85.00,,-94.90,Deductible - PayPal services
+03/03/2025,PAYPALAUSTRALIA | 1040599066562,11.09,,-9.90,Deductible - PayPal services
+04/03/2025,PAYPALAUSTRALIA | 1040647984504,,8.88,-86.02,PayPal refund (excluded)
+04/03/2025,OVERDRAWNFEE,15.00,,-101.02,Deductible - Bank fees
+05/03/2025,PAYPALAUSTRALIA | 1040669324588,2.70,,-103.72,Deductible - PayPal services
+06/03/2025,OVERDRAWNFEE,15.00,,-118.72,Deductible - Bank fees
+06/03/2025,PAYPALAUSTRALIA | 1040703581799,13.99,,-132.71,Deductible - PayPal services
+07/03/2025,OVERDRAWNFEE,15.00,,-147.71,Deductible - Bank fees
+10/03/2025,PAYPALAUSTRALIA | 1040767634500,14.99,,-162.70,Deductible - PayPal services
+11/03/2025,OVERDRAWNFEE,15.00,,-177.70,Deductible - Bank fees
+14/03/2025,PAYPALAUSTRALIA | 1040872854891,200.00,,-377.70,Deductible - PayPal services
+14/03/2025,PAYPALAUSTRALIA | 1040872831426,200.00,,-177.70,Deductible - PayPal services
+14/03/2025,OSKOWITHDRAWAL 14MAR20:55 | HosseinHayati,400.00,,22.30,Drawings - Personal (transfer to self)
+14/03/2025,OSKODEPOSIT 14MAR20:44 | BillGHOLAMAMIRI,,600.00,422.30,Income (Gholam Amiri)
+15/03/2025,DIRECTDEBIT DISHONOUR,,200.00,-177.70,Bank reversal
+15/03/2025,DIRECTDEBIT DISHONOUR,,200.00,22.30,Bank reversal
+18/03/2025,PAYPALAUSTRALIA | 1040958691060,200.00,,-177.70,Deductible - PayPal services
+19/03/2025,OSKODEPOSIT 19MAR10:15 | Maleki OmidaliMaleki,,600.00,422.30,Income (Maleki)
+19/03/2025,OVERDRAWNFEE,15.00,,7.30,Deductible - Bank fees
+19/03/2025,OSKOWITHDRAWAL 19MAR10:50 | HosseinHayati,400.00,,22.30,Drawings - Personal (transfer to self)
+20/03/2025,OSKOWITHDRAWAL 20MAR12:18 | HosseinHayati,3000.00,,7007.30,Drawings - Personal (transfer to self)
+20/03/2025,OSKODEPOSIT 20MAR12:04 | etemadappAliHaidariMRALIMADADHAID,,10000.00,10007.30,Income (etemad)
+26/03/2025,OSKOWITHDRAWAL 26MAR10:47 | HosseinHayati,1000.00,,6007.30,Drawings - Personal (transfer to self)
+28/03/2025,OSKOWITHDRAWAL 28MAR20:15 | HosseinHayati,500.00,,5507.30,Drawings - Personal (transfer to self)
+31/03/2025,OSKOWITHDRAWAL 30MAR11:41 | HosseinHayati,500.00,,5007.30,Drawings - Personal (transfer to self)
+31/03/2025,OSKOWITHDRAWAL 30MAR16:05 | HosseinHayati,500.00,,4507.30,Drawings - Personal (transfer to self)
+31/03/2025,PAYPALAUSTRALIA | 1041225340280,14.98,,4492.32,Deductible - PayPal services
+31/03/2025,DEBITINTEREST,0.57,,4491.75,Deductible - Bank fees
+31/03/2025,ACCOUNT-KEEPINGFEE,10.00,,4481.75,Deductible - Bank fees
+01/04/2025,OSKODEPOSIT 01APR13:34 | INV0594INV0594CASPIAGLOBAPT,,600.00,5081.75,Income (invoice/ref)
+05/04/2025,OSKOWITHDRAWAL 05APR11:07 | HosseinHayati,500.00,,4581.75,Drawings - Personal (transfer to self)
+08/04/2025,OSKOWITHDRAWAL 08APR13:58 | HosseinHayati,500.00,,4081.75,Drawings - Personal (transfer to self)
+09/04/2025,EFTPOSDEBIT 09APR10:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,4066.76,Deductible - Hardware/SW
+09/04/2025,OSKOWITHDRAWAL 09APR12:06 | HosseinHayati,500.00,,3566.76,Drawings - Personal (transfer to self)
+10/04/2025,OSKOWITHDRAWAL 10APR11:24 | HosseinHayati,500.00,,3066.76,Drawings - Personal (transfer to self)
+14/04/2025,OSKOWITHDRAWAL 13APR11:38 | HosseinHayati,200.00,,2866.76,Drawings - Personal (transfer to self)
+14/04/2025,OSKOWITHDRAWAL 14APR10:42 | HosseinHayati,500.00,,2366.76,Drawings - Personal (transfer to self)
+15/04/2025,OSKOWITHDRAWAL 15APR16:56 | HosseinHayati,300.00,,2066.76,Drawings - Personal (transfer to self)
+16/04/2025,OSKOWITHDRAWAL 16APR17:42 | HosseinHayati,500.00,,1566.76,Drawings - Personal (transfer to self)
+19/04/2025,OSKOWITHDRAWAL 19APR13:11 | HosseinHayati,500.00,,1066.76,Drawings - Personal (transfer to self)
+23/04/2025,OSKOWITHDRAWAL 23APR09:51 | HosseinHayati,500.00,,566.76,Drawings - Personal (transfer to self)
+28/04/2025,OSKOWITHDRAWAL 28APR11:00 | HosseinHayati,500.00,,66.76,Drawings - Personal (transfer to self)
+28/04/2025,PAYPALAUSTRALIA | 1041822954333,16.35,,50.41,Deductible - PayPal services
+30/04/2025,ACCOUNT-KEEPINGFEE,10.00,,40.41,Deductible - Bank fees
+02/05/2025,PAYPALAUSTRALIA | 1041902902634,1.82,,38.59,Deductible - PayPal services
+02/05/2025,PAYPALAUSTRALIA | 1041908084246,11.09,,27.50,Deductible - PayPal services
+06/05/2025,OSKODEPOSIT 06MAY13:49 | RimaKHAWARHOMEWAREWHOLESALEPTYLTD,,600.00,627.50,Income (Rima)
+06/05/2025,OSKODEPOSIT 06MAY16:12 | Inv0602SaffronglobalgrocerieSANACO,,600.00,1227.50,Income (invoice/ref)
+06/05/2025,PAYPALAUSTRALIA | 1042017278523,13.99,,1213.51,Deductible - PayPal services
+07/05/2025,OSKOWITHDRAWAL 07MAY08:34 | HosseinHayati,1200.00,,613.51,Drawings - Personal (transfer to self)
+07/05/2025,OSKODEPOSIT 07MAY12:08 | Inv0599SABAHINVESTMENTGROUPPTYLTD,,600.00,1813.51,Income (invoice/ref)
+08/05/2025,OSKODEPOSIT 08MAY11:46 | ForSUSTRACandAlanmoAKBARGHEYSAR,,3600.00,4213.51,Income (Sustrac/Akbar Gheysar)
+09/05/2025,EFTPOSDEBIT 09MAY10:22 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,4198.52,Deductible - Hardware/SW
+12/05/2025,OSKOWITHDRAWAL 11MAY19:13 | HosseinHayati,2190.00,,2008.52,Drawings - Personal (transfer to self)
+12/05/2025,OSKOWITHDRAWAL 12MAY13:05 | HosseinHayati,500.00,,1508.52,Drawings - Personal (transfer to self)
+14/05/2025,OSKOWITHDRAWAL 14MAY09:23 | HosseinHayati,500.00,,1008.52,Drawings - Personal (transfer to self)
+17/05/2025,OSKOWITHDRAWAL 17MAY08:54 | HosseinHayati,500.00,,508.52,Drawings - Personal (transfer to self)
+20/05/2025,OSKOWITHDRAWAL 20MAY12:19 | HosseinHayati,500.00,,608.52,Drawings - Personal (transfer to self)
+20/05/2025,OSKODEPOSIT 20MAY14:48 | INV0593INV0593GHASEMPOURMANAF,,600.00,1108.52,Income (invoice/ref)
+21/05/2025,PAYPALAUSTRALIA | 1042326951254,55.00,,953.52,Deductible - PayPal services
+21/05/2025,OSKODEPOSIT 21MAY12:03 | INV0595MoneyStudioINV0595MoneyStudio,,1000.00,1608.52,Income (MoneyStudio)
+21/05/2025,OSKOWITHDRAWAL 21MAY11:32 | HosseinHayati,600.00,,1008.52,Drawings - Personal (transfer to self)
+24/05/2025,OSKODEPOSIT 24MAY13:23 | INV0603PaymentIDREESMONEYEXP,,600.00,1553.52,Income (invoice/ref)
+24/05/2025,OSKOWITHDRAWAL 24MAY14:29 | HosseinHayati,500.00,,1053.52,Drawings - Personal (transfer to self)
+26/05/2025,PAYPALAUSTRALIA | 1042389842001,102.43,,951.09,Deductible - PayPal services
+27/05/2025,SCTDEPOSIT 27MAY10:32 | radioneshathayatiMASOUDZOOHORI,,1000.00,1951.09,Income (referred customer)
+27/05/2025,OSKOWITHDRAWAL 27MAY15:00 | HosseinHayati,1900.00,,51.09,Drawings - Personal (transfer to self)
+28/05/2025,CASHDEPOSIT 605 | INV0605,,600.00,651.09,Income (invoice/ref)
+28/05/2025,PAYPALAUSTRALIA | 1042474845844,16.26,,634.83,Deductible - PayPal services
+31/05/2025,ACCOUNT-KEEPINGFEE,10.00,,624.83,Deductible - Bank fees
+02/06/2025,PAYPALAUSTRALIA | 1042577589650,11.09,,613.74,Deductible - PayPal services
+02/06/2025,PAYPALAUSTRALIA | 1042564138248,85.00,,528.74,Deductible - PayPal services
+03/06/2025,OSKOWITHDRAWAL 03JUN15:14 | HosseinHayati,500.00,,28.74,Drawings - Personal (transfer to self)
+04/06/2025,OSKODEPOSIT 04JUN16:19 | RIMA0606Rima0606KHATOOPTY,,600.00,628.74,Income (Rima)
+06/06/2025,PAYPALAUSTRALIA | 1042686368299,13.99,,614.75,Deductible - PayPal services
+09/06/2025,OSKOWITHDRAWAL 08JUN12:50 | HosseinHayati,500.00,,114.75,Drawings - Personal (transfer to self)
+09/06/2025,EFTPOSDEBIT 09JUN10:23 | PAYPAL*APPLE.COM/BILL Sydney AU,14.99,,99.76,Deductible - Hardware/SW
+10/06/2025,OSKOWITHDRAWAL 10JUN16:01 | HosseinHayati,80.00,,19.76,Drawings - Personal (transfer to self)
+11/06/2025,OSKOWITHDRAWAL 11JUN09:30 | HosseinHayati,600.00,,319.76,Drawings - Personal (transfer to self)
+11/06/2025,SCTDEPOSIT 11JUN07:24 | SentviaWiseSentviaWisePmePty.Ltd,,600.00,619.76,Income (PME)
+11/06/2025,CASHDEPOSIT,,300.00,919.76,Director Loan (cash no ref)
+12/06/2025,OSKOWITHDRAWAL 12JUN16:25 | HosseinHayati,300.00,,19.76,Drawings - Personal (transfer to self)
+13/06/2025,REMITEXPTYLTD | INV0596-Second,,1000.00,1019.76,Income (invoice/ref)
+14/06/2025,OSKOWITHDRAWAL 14JUN11:28 | HosseinHayati,500.00,,519.76,Drawings - Personal (transfer to self)
+16/06/2025,OSKODEPOSIT 15JUN11:21 | NIKEANIKEAPTYLTD,,600.00,1119.76,Income (Nikea Pty)
+16/06/2025,OSKOWITHDRAWAL 16JUN12:52 | HosseinHayati,500.00,,619.76,Drawings - Personal (transfer to self)
+17/06/2025,OSKODEPOSIT 17JUN21:22 | ExpressExpressNICOLEPARSA,,500.00,1119.76,Income (Express)
+19/06/2025,OSKOWITHDRAWAL 19JUN13:09 | HosseinHayati,500.00,,619.76,Drawings - Personal (transfer to self)
+20/06/2025,OSKOWITHDRAWAL 20JUN17:39 | HosseinHayati,500.00,,119.76,Drawings - Personal (transfer to self)
+20/06/2025,PAYPALAUSTRALIA | 1042976340123,25.52,,94.24,Deductible - PayPal services
+23/06/2025,PAYPALAUSTRALIA | 1042994903688,55.00,,-65.76,Deductible - PayPal services
+23/06/2025,OSKOWITHDRAWAL 22JUN15:49 | HosseinHayati,90.00,,4.24,Drawings - Personal (transfer to self)
+23/06/2025,PAYPALAUSTRALIA | 1042990891662,15.00,,-10.76,Deductible - PayPal services
+24/06/2025,OSKOWITHDRAWAL 24JUN16:37 | HosseinHayati,500.00,,34.24,Drawings - Personal (transfer to self)
+24/06/2025,OVERDRAWNFEE,15.00,,19.24,Deductible - Bank fees
+24/06/2025,OSKODEPOSIT 24JUN16:36 | FoxRITALATIF,,600.00,534.24,Income (Rita Latif/Fox Travel)
+30/06/2025,PAYPALAUSTRALIA | 1043142996532,16.03,,1003.21,Deductible - PayPal services
+30/06/2025,DEBITINTEREST,0.02,,1003.19,Deductible - Bank fees
+30/06/2025,CASHDEPOSIT 611,,1500.00,1519.24,Director Loan (cash no ref)
+30/06/2025,OSKOWITHDRAWAL 30JUN14:33 | HosseinHayati,500.00,,1019.24,Drawings - Personal (transfer to self)
+30/06/2025,ACCOUNT-KEEPINGFEE,10.00,,993.19,Deductible - Bank fees
